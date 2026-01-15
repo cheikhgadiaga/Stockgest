@@ -1,0 +1,19 @@
+ <h2>Liste des produits</h2>
+
+<table border="1">
+  <tr>
+    <th>Nom</th>
+    <th>Quantité</th>
+    <th>Prix</th>
+    <th>Action</th>
+  </tr>
+
+  <tr *ngFor="let p of products">
+    <td>{{ p.name }}</td>
+    <td>{{ p.quantity }}</td>
+    <td>{{ p.price }} FCFA</td>
+    <td>
+      <button (click)="delete(p.id)">Supprimer</button>
+    </td>
+  </tr>
+</table>
